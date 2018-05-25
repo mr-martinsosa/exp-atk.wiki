@@ -1,1 +1,1 @@
-https://i.imgur.com/5KwjEgN.png
+https://imgur.com/5KwjEgN
